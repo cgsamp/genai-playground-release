@@ -1,0 +1,59 @@
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        model: gpt-3.5-turbo
+        options:
+          temperature: 0.7
+          max-tokens: 1000
+
+  application:
+    name: genai
+
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_SERVER}:${POSTGRES_PORT}/${APP_DATABASE}
+    username: ${POSTGRES_APP_USERNAME}
+    password: ${POSTGRES_APP_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+  sql:
+    init:
+      mode: always
+      schema-location: classpath:/schema.sql
+logging:
+  level:
+    '[org.springframework.ai]': INFO
+    '[org.springframework.boot.autoconfigure]': INFO
+    '[org.springframework.web]': INFO
+    '[org.springframework.web.filter.CommonsRequestLoggingFilter]': DEBUG
+    '[net.sampsoftware.genai]': DEBUG
+    '[net.sampsoftware.genai.controller]': DEBUG
+    '[net.sampsoftware.genai.service]': DEBUG
+    '[net.sampsoftware.genai.exception]': DEBUG
+    '[org.springframework.web.client.RestTemplate]': DEBUG
+    '[org.springframework.orm.jpa]': WARN
+    '[org.hibernate.SQL]': WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level [%X{requestId}] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level [%X{requestId}] %logger{36} - %msg%n"
+  file:
+    name: logs/genai-application.log
+    max-size: 10MB
+    max-history: 30
+
+server:
+  port: 8080
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method

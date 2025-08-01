@@ -1,0 +1,125 @@
+# Next.js / Frontend
+.next/
+out/
+node_modules/
+.pnp
+.pnp.js
+coverage/
+.vercel
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.turbo
+
+# Spring Boot / Backend
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Keep some IntelliJ config files for convenience
+.idea/*
+!.idea/modules.xml
+!.idea/runConfigurations/
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+
+# IDE user-specific files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.ids
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/gradle.xml
+.idea/libraries/
+
+# Module files - including for convenience
+# *.iml
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# IDE - Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Database
+*.db
+*.sqlite
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+.http.env.json
+*.private.*
+!.env.example
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Cache files
+.cache/
+.eslintcache
+.npm
+.sass-cache
+
+# Generated files
+dist/
+build/
+public/sitemap.xml
+public/sitemap.xml.gz
+public/robots.txt
+
+# Misc
+.temp/
+temp/
+tmp/
+
+.claude
